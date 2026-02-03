@@ -1,0 +1,129 @@
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.bak
+*.orig
+*.rej
+
+.vscode/
+.idea/
+*.code-workspace
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtualenvs
+.venv/
+venv/
+env/
+.ENV/
+.python-version
+
+# Packaging
+dist/
+build/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Logs
+*.log
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Project caches (ours)
+# =========================
+.cache/
+**/.cache/
+
+# HuggingFace / Transformers cache
+.hf_cache/
+huggingface/
+**/huggingface/
+**/transformers/
+
+# Coqui TTS cache
+tts/
+**/tts/
+TTS_cache/
+**/TTS_cache/
+
+# If you export these env vars to local .cache
+.cache/huggingface/
+.cache/tts/
+
+# =========================
+# Runtime outputs / artifacts
+# =========================
+out.wav
+out_*.wav
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+
+*.mp4
+*.mkv
+*.mov
+*.webm
+
+# If you keep raw recordings in repo root (recommended ignore)
+2026-*.mp4
+
+# Generated / temporary assets
+assets/*.wav
+assets/*.mp3
+assets/*.flac
+assets/*.mp4
+assets/*.mkv
+assets/*.mov
+
+# keep folder itself
+!assets/.gitkeep
+
+# =========================
+# Torch / CUDA / Triton caches
+# =========================
+.triton/
+torch_compile_cache/
+**/.triton/
+**/torch_compile_cache/
+**/.nv/
+**/.nvidia/
+**/.cuda/
+
+# =========================
+# Local secrets / tokens / env
+# =========================
+.env
+.env.*
+*.env
+secrets/
+*.key
+*.pem
+*.p12
+*.token
+
+# =========================
+# Model weights (if any end up in repo)
+# =========================
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
